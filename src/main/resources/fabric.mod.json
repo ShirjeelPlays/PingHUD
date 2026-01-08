@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "pinghud",
+  "version": "1.0.0",
+  "name": "Ping HUD",
+  "description": "A simple client-side ping HUD with dynamic colors",
+  "authors": ["Shirjeel_plays"],
+  "environment": "client",
+
+  "entrypoints": {
+    "client": [
+      "com.example.pinghud.PingHudMod"
+    ]
+  },
+
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "~1.21",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
